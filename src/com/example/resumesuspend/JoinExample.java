@@ -6,6 +6,7 @@ public class JoinExample {
 			for (int i = 1; i <= 6; i++) {
 				try {
 					System.out.println(" Thread 1 : " + i);
+					System.out.println(Thread.MAX_PRIORITY);
 				} catch (Exception e) {
 					e.printStackTrace();
 				}
@@ -15,7 +16,8 @@ public class JoinExample {
 			for (int i = 1; i <= 6; i++) {
 				try {
 					System.out.println("  Thread 2 :  " + i);
-					t1.join();
+					System.out.println(Thread.MIN_PRIORITY);
+					//t1.join();
 				} catch (Exception e) {
 					e.printStackTrace();
 				}
