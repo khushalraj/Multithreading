@@ -2,7 +2,7 @@ package com.example.resumesuspend;
 
 public class SharedResource {
 
-	private boolean isItemPresent = false;
+	 boolean isItemPresent = false;
 
 	public synchronized void produce() {
 		System.out.println("Lock acquired");

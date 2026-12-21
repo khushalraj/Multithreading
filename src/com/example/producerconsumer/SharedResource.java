@@ -28,7 +28,7 @@ public class SharedResource {
 		notify();
 
 	}
-
+   
 	public synchronized int getItem() {
 		while (sharedBuffer.isEmpty()) {
 			try {
@@ -43,4 +43,5 @@ public class SharedResource {
 		return item;
 
 	}
+	
 }
