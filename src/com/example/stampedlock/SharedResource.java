@@ -9,6 +9,7 @@ public class SharedResource {
 
 	public void producer() {
 		long stamp = lock.readLock();
+		System.out.println(stamp);
 		try {
 			System.out.println(" lock acquired by : " + Thread.currentThread().getName());
 		} catch (Exception e) {
@@ -21,6 +22,7 @@ public class SharedResource {
 	}
 	public void consumer() {
 		long stamp = lock.writeLock();
+		System.out.println(stamp);
 		try
 		{
 			
