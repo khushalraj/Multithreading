@@ -4,10 +4,14 @@ public class SharedMain {
 	public static void main(String[] args) {
 		SharedResource shObj = new SharedResource();
 		Thread t1 = new Thread(() -> {
-			shObj.consumer();
+			for (int i = 0; i <= 2; i++) {
+				shObj.consumer();
+			}
 		});
 		Thread t2 = new Thread(() -> {
-			shObj.producer();
+			for (int i = 0; i <= 2; i++) {
+				shObj.producer();
+			}
 		});
 		t1.start();
 		t2.start();
